@@ -241,15 +241,31 @@ RESOURCES += resources
 # Settings only when its .qm is embedded (see docs/i18n.md).
 TRANSLATIONS = \
     translations/droidstar_de.ts \
+    translations/droidstar_fi.ts \
     translations/droidstar_fr.ts \
+    translations/droidstar_ga.ts \
+    translations/droidstar_hr.ts \
     translations/droidstar_it.ts \
     translations/droidstar_es.ts \
+    translations/droidstar_ja.ts \
+    translations/droidstar_lt.ts \
+    translations/droidstar_lv.ts \
+    translations/droidstar_mt.ts \
+    translations/droidstar_nl.ts \
     translations/droidstar_pl.ts \
     translations/droidstar_el.ts \
     translations/droidstar_cs.ts \
     translations/droidstar_da.ts \
     translations/droidstar_et.ts \
-    translations/droidstar_sk.ts
+    translations/droidstar_pt.ts \
+    translations/droidstar_pt_BR.ts \
+    translations/droidstar_ro.ts \
+    translations/droidstar_ru.ts \
+    translations/droidstar_sk.ts \
+    translations/droidstar_sl.ts \
+    translations/droidstar_sv.ts \
+    translations/droidstar_tr.ts \
+    translations/droidstar_zh.ts
 CONFIG += lrelease embed_translations
 QM_FILES_RESOURCE_PREFIX = /i18n
 # Qt's own translations (qtbase_<code>.qm, standard dialogs) for the languages Qt ships,

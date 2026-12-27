@@ -24,11 +24,12 @@ struct LanguageInfo {
     const char *nativeName;  // shown in the selector
 };
 
-// All 24 official EU languages. Only those with an embedded :/i18n/droidstar_<code>.qm
+// 24 official EU languages + 4 additional (Chinese, Japanese, Russian, Turkish).
+// Only those with an embedded :/i18n/droidstar_<code>.qm
 // (plus the English source language) are offered, so listing a language here is harmless.
 const LanguageInfo kLanguages[] = {
     { "en", "English",    "English" },
-    { "bg", "Bulgarian",  "Български" },
+    { "zh", "Chinese",    "中文" },       // neu
     { "cs", "Czech",      "Čeština" },
     { "da", "Danish",     "Dansk" },
     { "de", "German",     "Deutsch" },
@@ -39,8 +40,8 @@ const LanguageInfo kLanguages[] = {
     { "fr", "French",     "Français" },
     { "ga", "Irish",      "Gaeilge" },
     { "hr", "Croatian",   "Hrvatski" },
-    { "hu", "Hungarian",  "Magyar" },
     { "it", "Italian",    "Italiano" },
+    { "ja", "Japanese",   "日本語" },      // neu
     { "lt", "Lithuanian", "Lietuvių" },
     { "lv", "Latvian",    "Latviešu" },
     { "mt", "Maltese",    "Malti" },
@@ -48,9 +49,11 @@ const LanguageInfo kLanguages[] = {
     { "pl", "Polish",     "Polski" },
     { "pt", "Portuguese", "Português" },
     { "ro", "Romanian",   "Română" },
+    { "ru", "Russian",    "Русский" },     // neu
     { "sk", "Slovak",     "Slovenčina" },
     { "sl", "Slovenian",  "Slovenščina" },
     { "sv", "Swedish",    "Svenska" },
+    { "tr", "Turkish",    "Türkçe" },      // neu
 };
 
 const char kSettingsKey[] = "UI/LANGUAGE";
